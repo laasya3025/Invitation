@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramzan Festival Invitation</title>
+
+<!-- Great Vibes Font -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        font-family: 'Great Vibes', cursive;
+        background: #faf6d6;
+        color: #064420;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    /* Border for entire invitation */
+    .invitation-wrapper {
+        border: 5px solid gold; /* Change 'gold' to 'green' if you prefer */
+        margin: 20px;
+        padding: 10px;
+        border-radius: 20px;
+    }
+
+    header {
+        padding: 40px 20px;
+        position: relative;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        color: rgb(228, 194, 1);
+        margin: 10px 0;
+    }
+
+    header p {
+        font-size: 1.5rem;
+    }
+
+    /* Hanging moon & star */
+    .hanging {
+        position: absolute;
+        top: 0;
+        width: 80px;
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: swing 3s ease-in-out infinite;
+    }
+
+    .string {
+        width: 2px;
+        height: 100px;
+        background: gold;
+    }
+
+    .moon, .star {
+        font-size: 3rem;
+        color: gold;
+    }
+
+    .moon-left { left: 40px; }
+    .star-right { right: 40px; }
+
+    @keyframes swing {
+        0%, 100% { transform: rotate(0deg); }
+        25% { transform: rotate(5deg); }
+        75% { transform: rotate(-5deg); }
+    }
+
+    /* Lanterns beside moon & star */
+    .lantern-wrapper {
+        position: absolute;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .string-lantern {
+        width: 2px;
+        height: 80px;
+        background: gold;
+    }
+
+    .lantern {
+        width: 50px;
+        height: 80px;
+        background: radial-gradient(circle at 50% 30%, #ffd700, #b8860b);
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+    }
+
+    /* Position lanterns next to moon and star */
+    .lantern-left {
+        left: 120px;
+    }
+    .lantern-right {
+        right: 120px;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(10px); }
+    }
+
+    /* Event details */
+    .details {
+        background: rgba(255, 215, 0, 0.2);
+        padding: 20px;
+        margin: 20px auto;
+        border-radius: 12px;
+        max-width: 600px;
+        border: 1px solid rgb(223, 190, 2);
+    }
+
+    .details h2 {
+        color: rgb(230, 195, 1);
+        font-size: 2rem;
+    }
+
+    /* RSVP section */
+    .rsvp {
+        margin-top: 30px;
+        background: rgba(255, 215, 0, 0.2);
+        padding: 25px;
+        color: rgb(224, 191, 2);
+        border-radius: 15px;
+        display: inline-block;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        transition: transform 0.3s ease;
+        border: 1px solid gold;
+    }
+
+    .rsvp:hover { transform: scale(1.05); }
+
+    .rsvp input, .rsvp button {
+        padding: 10px;
+        margin: 5px;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+    }
+
+    .rsvp input { width: 200px; }
+    .rsvp button {
+        background: #06612c;
+        color: rgb(216, 184, 3);
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 1.2rem;
+        opacity: 0.8;
+        color: #0e6331;
+    }
+</style>
+</head>
+<body>
+
+<div class="invitation-wrapper">
+    <!-- Hanging Moon -->
+    <div class="hanging moon-left">
+        <div class="string"></div>
+        <div class="moon">🌙</div>
+    </div>
+
+    <!-- Lantern near Moon -->
+    <div class="lantern-wrapper lantern-left">
+        <div class="string-lantern"></div>
+        <div class="lantern"></div>
+    </div>
+
+    <!-- Hanging Star -->
+    <div class="hanging star-right">
+        <div class="string"></div>
+        <div class="star">⭐</div>
+    </div>
+
+    <!-- Lantern near Star -->
+    <div class="lantern-wrapper lantern-right">
+        <div class="string-lantern"></div>
+        <div class="lantern"></div>
+    </div>
+
+    <header>
+        <h1>Ramzan Festival Invitation</h1>
+        <p>Join us in the celebration of togetherness, joy, and blessings.</p>
+    </header>
+
+    <section class="details">
+        <h2>Event Details</h2>
+        <p><strong>Date:</strong> 15th April 2025</p>
+        <p><strong>Time:</strong> 6:30 PM onwards</p>
+        <p><strong>Venue:</strong> Green Garden Banquet, Hyderabad</p>
+    </section>
+
+    <section class="rsvp">
+        <h3>RSVP Now</h3>
+        <form id="rsvpForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="number" placeholder="Your Phone Number" required>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>May this Ramzan bring peace, prosperity, and joy to all.</p>
+    </footer>
+</div>
+
+<script>
+    document.getElementById("rsvpForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+        this.reset();
+        alert("Your RSVP has been submitted!");
+    });
+</script>
+
+</body>
+</html>
